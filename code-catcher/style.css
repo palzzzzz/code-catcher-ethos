@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  background: #111;
+  color: white;
+  font-family: 'Comic Sans MS', cursive;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  padding: 10px;
+  background-color: black;
+  color: white;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+}
+
+canvas {
+  background: #222;
+  display: block;
+  margin: 0 auto;
+  border: 2px solid white;
+}
